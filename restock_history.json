@@ -1504,6 +1504,15 @@
       "day": "Saturday",
       "hour": 20,
       "qty": null
+    },
+    {
+      "retailer": "Walmart",
+      "name": "Mega Evolution Ascended Heroes Elite Trainer Box",
+      "store": "Online",
+      "timestamp": "2026-11-28T23:45:58.901244",
+      "day": "Saturday",
+      "hour": 23,
+      "qty": null
     }
   ],
   "last_summary": "2026-11-22T07:10:56.317071"
